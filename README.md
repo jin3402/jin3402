@@ -1,26 +1,21 @@
 <div align="center">
 
 <a href="https://jin3402.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=3182F6&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=90&lines=Jin-Hyeong+Lee;Software+Engineer+%7C+AI+Apps+%7C+Backend" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=3182F6&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=90&lines=Lee+Jin-Hyeong;Software+Engineer+%7C+AI+Service+%7C+AX" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![Blog](https://img.shields.io/badge/BLOG-jin3402.github.io-3182F6?style=for-the-badge&logo=githubpages&logoColor=white)](https://jin3402.github.io)
-[![Email](https://img.shields.io/badge/Email-gng09125@naver.com-03C75A?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:gng09125@naver.com)
-
-<p align="center">
-  <a href="https://github.com/jin3402"><img src="https://img.shields.io/badge/English-✔-3182F6?style=for-the-badge" alt="English"/></a>
-  <a href="https://github.com/jin3402/jin3402/blob/main/README.ko.md"><img src="https://img.shields.io/badge/한국어-보기-8B95A1?style=for-the-badge" alt="한국어"/></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-jin3402-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jin3402)
 
 </div>
 
 <br/>
 
-> I attach AI to real workflows and make sure it still works in production.
+> AI를 실제 사용 흐름에 맞게 붙이고, 운영 환경에서 제대로 동작하는지 끝까지 확인합니다.
 >
-> New-grad software engineer (B.E. Feb 2027) based in **Seoul (UTC+9)** — **open to remote roles.**
+> 아이디어를 직접 기획하고 **토스 앱인토스 미니앱으로 출시·운영**해 봤습니다.
 
 <br/>
 
@@ -29,19 +24,23 @@
 <table>
   <tr>
     <td>🎓 <b>Education</b></td>
-    <td><b>Shinhan University</b>, B.E. in Software Convergence (Mar 2021 – Feb 2027, expected)</td>
+    <td><b>신한대학교</b> 소프트웨어융합학과 (2021.03 ~ 2027.02 졸업 예정)</td>
   </tr>
   <tr>
     <td>💼 <b>Experience</b></td>
-    <td><b>Bain &amp; Company</b> — IT Intern, Technology Services Group (May – Aug 2026)</td>
+    <td><img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&amp;type=FAVICON&amp;fallback_opts=TYPE,SIZE,URL&amp;url=http://bain.com&amp;size=64" alt="Bain &amp; Company" height="16" align="absmiddle"/> <b>Bain &amp; Company</b> Technology Services Group · IT Support Intern (2026.05 ~ 2026.08)</td>
   </tr>
   <tr>
-    <td>🏆 <b>Awards</b></td>
-    <td><a href="https://axacademy.ai/axwar/cert/kbHt7cBPUn3l5OlJEOZvkebT"><b>Top 5%</b></a> — AX Talent War Online, problem set by Samil PwC (Nov 2026)<br/>Excellent Paper Award — KIITI Winter Conference (Nov 2025)</td>
+    <td>🏆 <b>Award</b></td>
+    <td>AX인재전쟁 온라인 1회차 (삼일PwC) <a href="https://axacademy.ai/axwar/cert/kbHt7cBPUn3l5OlJEOZvkebT"><b>상위 5%</b></a> (2026.11)<br/>우수논문상 — 한국정보기술전략혁신학회(KIITI) 동계학술대회 (2025.11)<br/>&nbsp;&nbsp;└ 「AI 기반 여행지 추천 및 경로 추천 애플리케이션 개발」</td>
   </tr>
   <tr>
-    <td>🌏 <b>Location</b></td>
-    <td>Seoul, South Korea · KST (UTC+9) · open to remote</td>
+    <td>🎖️ <b>Military</b></td>
+    <td>육군 통신병 (2023.04 ~ 2024.10, 병역필)</td>
+  </tr>
+  <tr>
+    <td>📍 <b>Location</b></td>
+    <td>Seoul, Korea</td>
   </tr>
 </table>
 
@@ -49,12 +48,12 @@
 
 ## Featured Projects
 
-| Project | What it is | Stack |
-|:--------|:-----------|:------|
-| [**AI Workflow Operations App**](https://github.com/jin3402/aurora-campaign-approval) | **Top 5%** hackathon build (solo, 1 week). Stops a ₩2.8B contract from auto-renewing unnoticed: the LLM proposes evidence, rule code decides amounts, dates and approvers. 44 design decisions, 134 tests. | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) |
-| [**Havruta AI Tutor**](https://github.com/20211400jiho/havruta-ai-tutor) | RAG tutor over **302K** curriculum documents (team capstone — I owned backend, RAG logic, deployment). Hybrid BM25 + vector search with RRF, server-side checks on AI judgments, 61 tests. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| [**GamSale**](https://github.com/jin3402/gamsale) | Game-deal aggregator across 5 stores — Toss mini-app + [website](https://gamsale.vercel.app). Solo, live since Jun 2026, **400+ organic users**, JS bundle −78%. | ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| [**Midpoint Finder**](https://github.com/jin3402/midpoint-finder) | Finds a fair meeting point for several people and suggests nearby places (first shipped app). | ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Kakao](https://img.shields.io/badge/Kakao_Map-FFCD00?style=flat-square&logo=kakao&logoColor=black) |
+| Project | Description | Stack |
+|:--------|:------------|:------|
+| [**AI 업무 운영 앱**](https://github.com/jin3402/aurora-campaign-approval) | AX인재전쟁 × 삼일PwC **상위 5%** — 계약 자동 갱신 전, 결재자가 원본 근거로 결정하게 돕는 AI 업무 운영 앱 | ![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [**하브루타 AI 튜터**](https://github.com/20211400jiho/havruta-ai-tutor) | 교육과정 자료 30만 건을 근거로 설명하고 되묻는 RAG 기반 AI 튜터 (팀 졸업작품, 테스트 61개) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| [**겜세일**](https://github.com/jin3402/gamsale) | 5개 플랫폼 할인 게임을 한 화면에 모은 토스 미니앱 + [웹사이트](https://gamsale.vercel.app) · **앱인토스 쇼핑 부문 31위** · 오가닉 누적 이용자 400명+ | ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| [**중간지점찾기**](https://github.com/jin3402/midpoint-finder) | 여러 출발지의 중간 위치와 주변 장소를 추천하는 토스 미니앱 (첫 실배포) | ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Kakao](https://img.shields.io/badge/Kakao_Map-FFCD00?style=flat-square&logo=kakao&logoColor=black) |
 
 <br/>
 
@@ -63,27 +62,47 @@
 <div align="center">
 
 **Languages**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend & AI**<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Frontend**<br/>
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
+**Backend & AI**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+
 **Infra**<br/>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+
+</div>
+
+<br/>
+
+## GitHub Stats
+
+<div align="center">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" />
+    <img src="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&include_all_commits=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub Stats" height="170" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jin3402&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jin3402&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+  </picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jin3402&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=jin3402&theme=default&hide_border=true" alt="GitHub Streak" />
+</picture>
 
 </div>
 
@@ -98,7 +117,6 @@
 <!-- BLOG-POST-LIST:END -->
 
 <br/>
-
 
 <div align="center">
 
