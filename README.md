@@ -89,8 +89,8 @@
 <div align="center">
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" />
-    <img src="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&include_all_commits=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub Stats" height="170" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+    <img src="https://github-readme-stats.vercel.app/api?username=jin3402&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub Stats" height="170" />
   </picture>
   &nbsp;
   <picture>
